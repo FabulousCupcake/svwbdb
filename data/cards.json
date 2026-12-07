@@ -147,6 +147,17 @@
         "skill_text": "",
         "flavour_text": "",
         "evo_flavour_text": ""
+      },
+      {
+        "hash": "cc3d6cd75f0043a7a9c920562bfdc443",
+        "evo_hash": "ba0001e8f64a4d7b89db21a79b5c9602",
+        "name": "",
+        "name_ruby": "",
+        "cv": "",
+        "illustrator": "nzaza",
+        "skill_text": "",
+        "flavour_text": "the knight always did his best to prove his allegiance to the captain. after all, making the captain mad was a sure way to get zapped.",
+        "evo_flavour_text": "once, the captain caught him napping and zapped him. somehow, that improved the knight's circulation and made him more energetic."
       }
     ],
     "related_card_ids": [],
@@ -1342,6 +1353,17 @@
         "skill_text": "",
         "flavour_text": "",
         "evo_flavour_text": ""
+      },
+      {
+        "hash": "4cf3327a1ea44c08908627163a1c0de8",
+        "evo_hash": "380d76057c4646a2b6aa53e054723eab",
+        "name": "",
+        "name_ruby": "",
+        "cv": "",
+        "illustrator": "nzaza",
+        "skill_text": "",
+        "flavour_text": "the fairy loved poking people with her sword, because then they would play tag with her.",
+        "evo_flavour_text": "one day, a masked man whipped up a whimsical breeze while playing with her. delighted by it, the fairy rode the wind right out of the forest."
       }
     ],
     "related_card_ids": [],
@@ -22144,7 +22166,19 @@
       "card_image_hash": "dc5dbf562e824624946f6fda987bff40",
       "card_banner_image_hash": "f1343ae491a7409ab1c6404ba5ffcdf5"
     },
-    "style_card_list": [],
+    "style_card_list": [
+      {
+        "hash": "d9cfd17a331b4fee90b5b15e5342c143",
+        "evo_hash": "07830a34edbe40fd8c31e7cd42c66569",
+        "name": "",
+        "name_ruby": "",
+        "cv": "Giselle Fernandez",
+        "illustrator": "nzaza",
+        "skill_text": "",
+        "flavour_text": "one day, for some reason the guardian golem couldn't understand, a barbecue was thrown on its belly.",
+        "evo_flavour_text": "the guardian golem felt all warm and fuzzy when it heard that the barbecue was delicious, but for some reason, it didn't get a single bite."
+      }
+    ],
     "related_card_ids": [],
     "specific_effect_card_ids": [],
     "specific_effects": []
